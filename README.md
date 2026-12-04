@@ -2,7 +2,7 @@
 # Datafac.Template
 
 A template repo for quickly creating a C# .NET package which builds on GitHub 
-and publish to NuGet.
+and publishes to NuGet.
 
 [![Build-Deploy](https://github.com/datafac/template/actions/workflows/dotnet.yml/badge.svg)](https://github.com/datafac/template/actions/workflows/dotnet.yml)
 ![NuGet Version](https://img.shields.io/nuget/v/Datafac.Template)
@@ -42,6 +42,7 @@ and publish to NuGet.
 11. Build, test, commit, re-test release in mode and push!
 
 ## Coming soon
+- SponsorCheck for verifying that consumers of your package are licensed to use your package.
 - Sample Benchmarking project using BenchmarkDotNet.
 - Sample data modelling project using DTOMaker.
 
