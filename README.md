@@ -18,6 +18,7 @@ and publishes to NuGet.
 - Visual Studio centric .gitignore
 - Github workflow to build, test and deploy to Nuget
 - NerdBank.GitVersioning
+- SponsorCheck - checks for sponsorship of the package at build time - remove if not needed
 - strong naming
 - build status and other badges
 - package targets netstandard2.0, net8.0, net10.0
@@ -44,7 +45,15 @@ and publishes to NuGet.
 11. Login to your NuGet account, and make sure Trusted Publishing is set up
 	for the repository in which this package will be published from. This is 
 	required for publishing from GitHub Actions.
-12. Build, test, commit, re-test release in mode and push!
+12. If SponsorCheck is not required, remove the package reference to SponsorCheck from the .csproj file. If required, 
+	make sure you have:
+	a) a GitHub account with sponsorship enabled and payment tiers configured
+	b) created a GitHub personal access token (PAT) for SponsorCheck to use to read your GitHub profile
+	c) saved the PAT in the local secrets store using the command `dotnet user-secrets set "SponsorCheck:GitHubToken" "<your token>"`
+	d) added the PAT to the GitHub environment variables named `GitHubToken`
+
+	For more information, refer to [SponsorCheck](https://github.com/SimonCropp/SponsorCheck)
+13. Build, test, commit, re-test release in mode and push!
 
 ## Coming soon
 - Sample Benchmarking project using BenchmarkDotNet.
