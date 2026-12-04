@@ -66,7 +66,14 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="SponsorCheck" Version="0.29.0" PrivateAssets="all" GitHubSponsorsAccount="Psiman62" />
+		<PackageReference Include="SponsorCheck" Version="0.29.0" PrivateAssets="all"
+						  GitHubSponsorsAccount="Psiman62" />
+		<SponsorExemption Include="NonProfit"
+						  Message="Sponsorship not required for non-profit organizations."
+						  MaxTermMonths="12" />
+		<SponsorExemption Include="Evaluation"
+						  Message="Sponsorship not required for short-term evaluations."
+						  MaxTermMonths="1" />
 	</ItemGroup>
 
 	<ItemGroup>
