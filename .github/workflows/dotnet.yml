@@ -32,6 +32,9 @@ jobs:
       with:
         dotnet-version: 11.x
 
+    - name: Set SponsorCheck token
+      run: dotnet user-secrets set "SponsorCheck:GitHubToken" "${{env.var.GitHubToken}}"
+
     - name: Restore dependencies
       run: dotnet restore
 
