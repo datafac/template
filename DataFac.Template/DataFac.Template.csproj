@@ -31,7 +31,8 @@
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
 		<EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
 		<AnalysisLevel>latest-all</AnalysisLevel>
-	</PropertyGroup>
+	  <UserSecretsId>2140f565-1219-4bac-8f10-df5bf370aee6</UserSecretsId>
+  </PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|netstandard2.0|AnyCPU'">
 	  <WarningLevel>3</WarningLevel>
@@ -62,6 +63,10 @@
 			<Pack>True</Pack>
 			<PackagePath>\</PackagePath>
 		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="SponsorCheck" Version="0.29.0" PrivateAssets="all" GitHubSponsorsAccount="Psiman62" />
 	</ItemGroup>
 
 	<ItemGroup>
